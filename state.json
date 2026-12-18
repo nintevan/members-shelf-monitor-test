@@ -117,5 +117,12 @@
     "price_max": 30.0,
     "price_min": 30.0,
     "title": "Rasasi Hawas Boa"
+  },
+  "15682202370091": {
+    "available": true,
+    "handle": "essential-parfums-bois-imperial-2",
+    "price_max": 75.0,
+    "price_min": 75.0,
+    "title": "Essential Parfums Bois Imperial"
   }
 }
