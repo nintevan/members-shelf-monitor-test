@@ -70,7 +70,7 @@
     "title": "Regalien Dem"
   },
   "15681181810731": {
-    "available": true,
+    "available": false,
     "handle": "khadlaj-shiyaaka-sky",
     "price_max": 25.0,
     "price_min": 25.0,
@@ -105,7 +105,7 @@
     "title": "House of Cosmo Polaris"
   },
   "15681211531307": {
-    "available": true,
+    "available": false,
     "handle": "louis-vuitton-orage",
     "price_max": 375.0,
     "price_min": 375.0,
