@@ -75,5 +75,12 @@
     "price_max": 300.0,
     "price_min": 300.0,
     "title": "Louis Vuitton L\u2019Immensite"
+  },
+  "15686950027307": {
+    "available": true,
+    "handle": "astre-exalte",
+    "price_max": 100.0,
+    "price_min": 100.0,
+    "title": "Astre Exalte"
   }
 }
