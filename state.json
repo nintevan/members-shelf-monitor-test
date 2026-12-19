@@ -47,5 +47,19 @@
     "price_max": 170.0,
     "price_min": 170.0,
     "title": "House of Cosmo Polaris"
+  },
+  "15686480363563": {
+    "available": true,
+    "handle": "tauer-air-du-desert-marocain",
+    "price_max": 115.0,
+    "price_min": 115.0,
+    "title": "Tauer L\u2019Air du Desert Marocain"
+  },
+  "15686928564267": {
+    "available": false,
+    "handle": "parfums-de-marly-percival-1",
+    "price_max": 90.0,
+    "price_min": 90.0,
+    "title": "Parfums de Marly Percival"
   }
 }
