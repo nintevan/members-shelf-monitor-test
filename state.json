@@ -110,5 +110,26 @@
     "price_max": 75.0,
     "price_min": 75.0,
     "title": "Essential Parfums Bois Imperial"
+  },
+  "15686474104875": {
+    "available": true,
+    "handle": "velixir-icarus",
+    "price_max": 35.0,
+    "price_min": 35.0,
+    "title": "Velixir Icarus"
+  },
+  "15686477119531": {
+    "available": true,
+    "handle": "parfums-de-marly-layton-1",
+    "price_max": 125.0,
+    "price_min": 125.0,
+    "title": "Parfums de Marly Layton"
+  },
+  "15686478594091": {
+    "available": true,
+    "handle": "essential-parfums-bois-imperial-copy",
+    "price_max": 75.0,
+    "price_min": 75.0,
+    "title": "Essential Parfums Bois Imperial (Copy)"
   }
 }
