@@ -55,6 +55,13 @@
     "price_min": 90.0,
     "title": "Parfums de Marly Percival"
   },
+  "15686936133675": {
+    "available": true,
+    "handle": "chanel-bleu-de-chanel",
+    "price_max": 135.0,
+    "price_min": 135.0,
+    "title": "Chanel Bleu de Chanel"
+  },
   "15686945144875": {
     "available": false,
     "handle": "louis-vuitton-l-immensite-1",
