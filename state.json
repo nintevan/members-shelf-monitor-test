@@ -94,5 +94,29 @@
     "price_max": 170.0,
     "price_min": 170.0,
     "title": "BDK Gris Charnel Extrait"
+  },
+  "15695169978411": {
+    "available": true,
+    "handle": "penhaligons-the-tragedy-of-lord-george",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5965.jpg?v=1797896399",
+    "price_max": 150.0,
+    "price_min": 150.0,
+    "title": "Penhaligons The Tragedy of Lord George"
+  },
+  "15695172337707": {
+    "available": true,
+    "handle": "penhaligons-the-blazing-mister-sam",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5966.jpg?v=1797896460",
+    "price_max": 170.0,
+    "price_min": 170.0,
+    "title": "Penhaligons The Blazing Mister Sam"
+  },
+  "15695174762539": {
+    "available": true,
+    "handle": "memo-paris-african-leather",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5967.jpg?v=1797896552",
+    "price_max": 150.0,
+    "price_min": 150.0,
+    "title": "Memo Paris African Leather"
   }
 }
