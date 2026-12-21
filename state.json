@@ -78,5 +78,21 @@
     "price_max": 100.0,
     "price_min": 100.0,
     "title": "Astre Exalte"
+  },
+  "15695081930795": {
+    "available": true,
+    "handle": "27-9-velour",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5942.jpg?v=1797894077",
+    "price_max": 150.0,
+    "price_min": 150.0,
+    "title": "27.9 Velour"
+  },
+  "15695090548779": {
+    "available": true,
+    "handle": "bdk-gris-charnel-extrait-1",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5952.jpg?v=1797894256",
+    "price_max": 170.0,
+    "price_min": 170.0,
+    "title": "BDK Gris Charnel Extrait"
   }
 }
