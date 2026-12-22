@@ -39,14 +39,6 @@
     "price_min": 25.0,
     "title": "Khadlaj Shiyaaka Silver"
   },
-  "15681207697451": {
-    "available": false,
-    "handle": "house-of-cosmo-polaris",
-    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5906.jpg?v=1797600527",
-    "price_max": 170.0,
-    "price_min": 170.0,
-    "title": "House of Cosmo Polaris"
-  },
   "15686480363563": {
     "available": true,
     "handle": "tauer-air-du-desert-marocain",
@@ -110,6 +102,14 @@
     "price_max": 125.0,
     "price_min": 125.0,
     "title": "Memo Paris Abu Dhabi"
+  },
+  "15695185084459": {
+    "available": true,
+    "handle": "ex-nihilo-sun-emperors-1",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5704.jpg?v=1796240084",
+    "price_max": 300.0,
+    "price_min": 300.0,
+    "title": "Ex Nihilo Sun Emperors"
   },
   "15695192064043": {
     "available": true,
