@@ -158,5 +158,13 @@
     "price_max": 140.0,
     "price_min": 140.0,
     "title": "27.9 Lapel"
+  },
+  "15701353955371": {
+    "available": true,
+    "handle": "ysl-nu-daring-cypress",
+    "image": null,
+    "price_max": 270.0,
+    "price_min": 270.0,
+    "title": "YSL Nu Daring Cypress"
   }
 }
