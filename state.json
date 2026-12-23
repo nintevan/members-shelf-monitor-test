@@ -7,14 +7,6 @@
     "price_min": 90.0,
     "title": "Nicolai Baikal Leather Intense"
   },
-  "15608510873643": {
-    "available": true,
-    "handle": "house-of-cosmo-dark-matter-and-lux-prima-limited-set",
-    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5844.jpg?v=1796608132",
-    "price_max": 400.0,
-    "price_min": 400.0,
-    "title": "House of Cosmo Dark Matter and Lux Prima Limited Set"
-  },
   "15681169489963": {
     "available": false,
     "handle": "amouage-search",
@@ -27,32 +19,32 @@
     "available": true,
     "handle": "khadlaj-shiyaaka-silver",
     "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5911.jpg?v=1797599951",
-    "price_max": 25.0,
-    "price_min": 25.0,
+    "price_max": 20.0,
+    "price_min": 20.0,
     "title": "Khadlaj Shiyaaka Silver"
   },
   "15686480363563": {
     "available": true,
     "handle": "tauer-air-du-desert-marocain",
     "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5938.heic?v=1797721697",
-    "price_max": 115.0,
-    "price_min": 115.0,
+    "price_max": 100.0,
+    "price_min": 100.0,
     "title": "Tauer L\u2019Air du Desert Marocain"
   },
   "15686936133675": {
     "available": true,
     "handle": "chanel-bleu-de-chanel",
     "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5947.heic?v=1797722065",
-    "price_max": 125.0,
-    "price_min": 125.0,
+    "price_max": 100.0,
+    "price_min": 100.0,
     "title": "Chanel Bleu de Chanel"
   },
   "15686950027307": {
     "available": true,
     "handle": "astre-exalte",
     "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5913.heic?v=1797723185",
-    "price_max": 100.0,
-    "price_min": 100.0,
+    "price_max": 80.0,
+    "price_min": 80.0,
     "title": "Astre Exalte"
   },
   "15695198224427": {
@@ -67,8 +59,8 @@
     "available": true,
     "handle": "27-9-lapel",
     "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6016.heic?v=1797977709",
-    "price_max": 140.0,
-    "price_min": 140.0,
+    "price_max": 100.0,
+    "price_min": 100.0,
     "title": "27.9 Lapel"
   }
 }
