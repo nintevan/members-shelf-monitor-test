@@ -3,17 +3,9 @@
     "available": true,
     "handle": "nicolai-baikal-leather-intense",
     "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5797.jpg?v=1796576652",
-    "price_max": 90.0,
-    "price_min": 90.0,
+    "price_max": 75.0,
+    "price_min": 75.0,
     "title": "Nicolai Baikal Leather Intense"
-  },
-  "15681169489963": {
-    "available": false,
-    "handle": "amouage-search",
-    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5905.jpg?v=1797599637",
-    "price_max": 275.0,
-    "price_min": 275.0,
-    "title": "Amouage Search"
   },
   "15681184858155": {
     "available": true,
@@ -22,14 +14,6 @@
     "price_max": 20.0,
     "price_min": 20.0,
     "title": "Khadlaj Shiyaaka Silver"
-  },
-  "15686480363563": {
-    "available": false,
-    "handle": "tauer-air-du-desert-marocain",
-    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5938.heic?v=1797721697",
-    "price_max": 100.0,
-    "price_min": 100.0,
-    "title": "Tauer L\u2019Air du Desert Marocain"
   },
   "15686936133675": {
     "available": true,
@@ -43,24 +27,48 @@
     "available": true,
     "handle": "astre-exalte",
     "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5913.heic?v=1797723185",
-    "price_max": 80.0,
-    "price_min": 80.0,
+    "price_max": 75.0,
+    "price_min": 75.0,
     "title": "Astre Exalte"
   },
-  "15695198224427": {
-    "available": false,
-    "handle": "acqua-di-parma-boungiorno",
-    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_5974.jpg?v=1797897426",
-    "price_max": 200.0,
-    "price_min": 200.0,
-    "title": "Acqua Di Parma Boungiorno"
+  "15701353955371": {
+    "available": true,
+    "handle": "ysl-nu-daring-cypress",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6018.heic?v=1797982199",
+    "price_max": 270.0,
+    "price_min": 270.0,
+    "title": "YSL Nu Daring Cypress"
   },
-  "15701266497579": {
-    "available": false,
-    "handle": "27-9-lapel",
-    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6016.heic?v=1797977709",
-    "price_max": 100.0,
-    "price_min": 100.0,
-    "title": "27.9 Lapel"
+  "15742587699243": {
+    "available": true,
+    "handle": "creed-iris-debonair-1",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6034.jpg?v=1798597971",
+    "price_max": 270.0,
+    "price_min": 270.0,
+    "title": "Creed Iris Debonair"
+  },
+  "15742594056235": {
+    "available": true,
+    "handle": "parfums-de-marly-greenley-1",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6033.jpg?v=1798598056",
+    "price_max": 125.0,
+    "price_min": 125.0,
+    "title": "Parfums de Marly Greenley"
+  },
+  "15742606245931": {
+    "available": true,
+    "handle": "sospiro-basso-1",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6035.jpg?v=1798598156",
+    "price_max": 140.0,
+    "price_min": 140.0,
+    "title": "Sospiro Basso"
+  },
+  "15742631084075": {
+    "available": true,
+    "handle": "house-of-cosmo-dark-matter",
+    "image": null,
+    "price_max": 140.0,
+    "price_min": 140.0,
+    "title": "House of Cosmo Dark Matter"
   }
 }
