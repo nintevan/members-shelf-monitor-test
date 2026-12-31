@@ -35,8 +35,8 @@
     "available": true,
     "handle": "house-of-cosmo-dark-matter",
     "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6065.heic?v=1798724140",
-    "price_max": 140.0,
-    "price_min": 140.0,
+    "price_max": 135.0,
+    "price_min": 135.0,
     "title": "House of Cosmo Dark Matter"
   },
   "15753390456875": {
@@ -54,5 +54,21 @@
     "price_max": 380.0,
     "price_min": 380.0,
     "title": "Penhaligons Portraits 3 Pack (Mr. Thompson, Mr. Sam, Lord George)"
+  },
+  "15753402744875": {
+    "available": true,
+    "handle": "memo-paris-collection-african-leather-russian-leather-abu-dhabi",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6057.heic?v=1798724759",
+    "price_max": 325.0,
+    "price_min": 325.0,
+    "title": "Memo Paris Collection (African Leather, Russian Leather, Abu Dhabi)"
+  },
+  "15753406775339": {
+    "available": true,
+    "handle": "roja-parfums-collection",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6052.heic?v=1798724947",
+    "price_max": 550.0,
+    "price_min": 550.0,
+    "title": "Roja Parfums Collection (Isola Blu (not pictured), Scandal, Vetiver)"
   }
 }
