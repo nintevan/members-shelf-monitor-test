@@ -40,7 +40,7 @@
     "title": "House of Cosmo Dark Matter"
   },
   "15753390456875": {
-    "available": true,
+    "available": false,
     "handle": "xerjoff-40-knots-1",
     "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6044.heic?v=1798724275",
     "price_max": 135.0,
@@ -110,5 +110,13 @@
     "price_max": 50.0,
     "price_min": 50.0,
     "title": "MFK 724"
+  },
+  "15754405314603": {
+    "available": true,
+    "handle": "celine-black-tie-1",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6070.heic?v=1798763654",
+    "price_max": 225.0,
+    "price_min": 225.0,
+    "title": "Celine Black Tie"
   }
 }
