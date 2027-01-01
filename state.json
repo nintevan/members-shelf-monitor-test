@@ -126,5 +126,29 @@
     "price_max": 35.0,
     "price_min": 35.0,
     "title": "Byredo Bal d\u2019Afrique Absolu"
+  },
+  "15754489954347": {
+    "available": true,
+    "handle": "louis-vuitton-symphony-2",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6072.heic?v=1798769373",
+    "price_max": 550.0,
+    "price_min": 550.0,
+    "title": "Louis Vuitton Symphony"
+  },
+  "15754494050347": {
+    "available": true,
+    "handle": "clive-christian-vanilla-orchid",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6075.heic?v=1798769559",
+    "price_max": 200.0,
+    "price_min": 200.0,
+    "title": "Clive Christian Vanilla Orchid"
+  },
+  "15754497851435": {
+    "available": true,
+    "handle": "guerlain-honey-tobacco",
+    "image": "https://cdn.shopify.com/s/files/1/0691/9890/5387/files/IMG_6074.heic?v=1798769646",
+    "price_max": 200.0,
+    "price_min": 200.0,
+    "title": "Guerlain Honey Tobacco"
   }
 }
